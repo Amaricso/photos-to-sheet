@@ -1,0 +1,4 @@
+__pycache__/
+venv/
+google-key.json
+config.json

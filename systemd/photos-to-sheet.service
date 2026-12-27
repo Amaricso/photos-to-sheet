@@ -1,0 +1,7 @@
+[Unit]
+Description=Enter new workout photos into the Google Sheet
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/photos-to-sheet/venv/bin/python -u %h/.local/share/photos-to-sheet/photos_to_sheet.py
+TimeoutStartSec=30min

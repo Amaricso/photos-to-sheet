@@ -1,0 +1,6 @@
+{
+  "drive_folder": "ID of your Drive folder",
+  "sheet": "ID of your Google Sheet",
+  "gemini_key": "your Gemini API key",
+  "gemini_model": "gemini-helium"
+}
