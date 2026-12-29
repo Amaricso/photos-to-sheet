@@ -33,7 +33,7 @@ The rules:
 You need only Python 3:
 
 ```sh
-git clone https://github.com/Amaricso/photos-to-sheet.git
+git clone https://github.com/Paul-F-Dev/photos-to-sheet.git
 cd photos-to-sheet
 python3 demo.py
 ```
@@ -66,7 +66,7 @@ You do this once.
 You need Linux with systemd, Python 3.10 or newer, and `git`. On Debian and Ubuntu, also run `sudo apt install python3-venv libnotify-bin`.
 
 ```sh
-git clone https://github.com/Amaricso/photos-to-sheet.git
+git clone https://github.com/Paul-F-Dev/photos-to-sheet.git
 cd photos-to-sheet
 ./install.sh
 ```
@@ -117,6 +117,6 @@ The version I use at home is older and larger: it also enters shop receipts. Thi
 
 It was tested with the real Google Drive, Google Sheets and Gemini, on Arch Linux with GNOME. Gemini read five displays correctly, two of them on real photos, and reported a sixth one with a reflection as unreadable. macOS and Windows are untested, and the installer doesn't support them.
 
-I fix bugs that I can reproduce. Please [report them here](https://github.com/Amaricso/photos-to-sheet/issues).
+I fix bugs that I can reproduce. Please [report them here](https://github.com/Paul-F-Dev/photos-to-sheet/issues).
 
 License: [MIT](LICENSE)
